@@ -1,6 +1,6 @@
 # EP11《毕业》｜剧本正文
 
-> 状态：**DRAFT / STEP9 IN PROGRESS**。S01–21为主创确认的工作文本，非STEP12逐场锁定。以[Treatment](treatment.md)为执行依据；对白先按自然日语起稿，再以自然中文呈现。
+> 状态：**DRAFT / STEP9 COMPLETE**。S01–21（含S15a、S17a）为主创确认的工作文本，非STEP12逐场锁定。[STEP10 连续性审查](continuity-review.md)已通过，下一入口STEP11。以[Treatment](treatment.md)为执行依据；对白先按自然日语起稿，再以自然中文呈现。
 
 ## S01｜内景·3-C 教室·中午
 
