@@ -14,7 +14,7 @@
 
 ## STEP16 FINAL READY CHECK
 
-- STEP0–15 的 13 份标准产出物齐全，拟列入 FINAL 索引的文件均已从主分支基线核对。STEP16 的 `FINAL.md` 待主创明确确认后建立；STEP17 的 canon 传播尚未启动。
+- STEP0–15 的 13 份标准产出物齐全，拟列入 FINAL 索引的文件均已从主分支基线核对。STEP16 的 `FINAL.md` 在主创明确确认后建立；STEP17 的 canon 传播尚未启动。
 - 正文 23 场与逐场记录的场号、顺序逐一匹配，23/23 均为 LOCKED。抽核 S17a、S18、S19 的已确认修订和 S21 开饭前切黑，均在锁定正文中。
 - STEP15 已收口；现行文件头与项目入口中的陈旧阶段说明已校正，历史过程保留。剧本仅更新状态栏，场景内容不变。
-- **FINAL READY｜待主创明确确认 FINAL。** 不以就绪核对代替定稿授权，不启动 STEP17 或 EP12。
+- **FINAL READY CHECK：PASS。** 就绪核对完成后，主创另行明确确认定稿；见 [FINAL 索引](FINAL.md)。本轮未启动 STEP17 或 EP12。

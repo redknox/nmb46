@@ -36,7 +36,7 @@
 - EP09《选择》：**FINAL / LOCKED**
 - EP09 Canon Propagation 与 Link / Status Audit：**PASS / CLOSED**
 - EP08 Canon Propagation 与 Link / Status Audit：**PASS / CLOSED**
-- 当前状态：**EP01—EP09 均已 FINAL；EP11《毕业》STEP0–15 已收口，STEP16 FINAL READY，待主创确认 FINAL。** [剧本正文](docs/episodes/ep11/screenplay.md) 23/23 场已锁；[最终通读与就绪核对](docs/episodes/ep11/final-read.md)已齐。STEP8 重跑纸面估时 52:15，尚未经实测。
+- 当前状态：**EP01—EP09 已 FINAL；EP11《毕业》已 FINAL / LOCKED。** [定稿索引](docs/episodes/ep11/FINAL.md) · [剧本正文](docs/episodes/ep11/screenplay.md)。STEP17 设定同步与全库链接审计尚未启动；EP12 尚未正式开发。
 - EP11 权威任务定义：[episode-brief.md](docs/episodes/ep11/episode-brief.md)；现实审查与已确认典礼流程：[reality-review.md](docs/episodes/ep11/reality-review.md)；人物跑测与SNS信息流参考：[behavior-run.md](docs/episodes/ep11/behavior-run.md)（PASS / CLOSED）；[故事骨架与结构压力测试](docs/episodes/ep11/beat-sheet.md)（STEP4 PASS / CLOSED；约50分钟为成片试算）。EP10 未正式开发，EP12 仅确认与 EP11 的结构接口，尚未启动正式开发。
 
 EP09 先于 EP08 完成属于有意的非线性开发顺序。EP08 现已完成 STEP0–17，Showrunner FINAL、Canon Propagation、Link / Status Audit 全部 CLOSED。正片唯一母稿为 `docs/episodes/ep08/screenplay.md`，状态索引见 `docs/episodes/ep08/FINAL.md`，长期事实见 `docs/structure/ep08-final-canon-lock.md`，体育祭运行规则见 `docs/world/sports-festival-lock.md`。
