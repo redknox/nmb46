@@ -4,7 +4,7 @@
 
 ## 当前状态｜EP10《旧礼堂》
 
-**DEVELOPMENT / STEP2 IN PROGRESS。** 主创已指定 EP10；本任编剧藤原千秋。STEP0–1 CLOSED：[任务定义](../episodes/ep10/episode-brief.md) LOCKED；[现实审查](../episodes/ep10/reality-review.md) PASS。1M / 1S / 7L / 8R，樱井唯一 M。演劇部已按主创授权补入世界设定；其他本集工程、演出与行为细节尚未传播为项目级 canon。[人物跑测](../episodes/ep10/behavior-run.md) DRAFT，首轮樱井与真夏，Gate 2 未通过。具体工程工期窗口须在STEP3前确认；告别演出以获准安全使用为前提。EP12 未正式开发。
+**DEVELOPMENT / STEP3 IN PROGRESS。** 主创指定 EP10；本任编剧藤原千秋。STEP0–2 CLOSED：[任务定义](../episodes/ep10/episode-brief.md) LOCKED；[现实审查](../episodes/ep10/reality-review.md) PASS；[人物跑测](../episodes/ep10/behavior-run.md) PASS / CLOSED（2026-12-01 主创确认 Gate 2）。1M / 1S / 7L / 8R，樱井唯一 M。[生徒会会则](../world/student-council-rules-lock.md) 已锁；樱井独立判断、評議員会8赞成3反对1弃权。三次研究会议及法人正式审议；表决为戏剧高潮；樱井小ending后连续音乐会为情绪高潮及总ending：《おんがく》无伴奏女声四部、《またあえる日まで》生田木吉他、高三领唱与全场应答。Fukase满意于两种录音。STEP3入口先明确两案停用窗口及安全演出时序，再设计故事骨架；尚未锁Beat Sheet、场次或对白。演劇部与自治制度已获授权传播，其他本集新增世界细节按后续流程处理。EP12未正式开发。
 
 ## 此前正式收口｜EP11《毕业》
 
