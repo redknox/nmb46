@@ -22,4 +22,4 @@
 
 ## 后续
 
-STEP17 Canon Propagation／Link & Status Audit 尚未启动。EP12 仅有已确认的分集接口，未启动正式开发。
+STEP17 Canon Propagation／Link & Status Audit：**PASS / CLOSED**。[传播与审计](canon-propagation.md) · [跨集 canon](../../structure/ep11-final-canon-lock.md)。EP12 仅有已确认的分集接口，未启动正式开发。

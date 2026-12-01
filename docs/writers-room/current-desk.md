@@ -2,7 +2,11 @@
 
 > 状态：**OPERATIONAL / NON-CANON**。这是恢复点，权威仍以 README、episode 稳定文件、Canon 与 Git 为准。
 
-## 最近正式收口
+## 当前状态｜EP11《毕业》
+
+**FINAL / LOCKED；STEP0–17 CLOSED。** [定稿索引](../episodes/ep11/FINAL.md) · [正片](../episodes/ep11/screenplay.md) · [传播与审计](../episodes/ep11/canon-propagation.md)。EP10、EP12 均未正式开发，下一正式开发对象待主创指定。以下早期开发记录为历史，以本段及 FINAL 索引为准。
+
+## 此前正式收口｜EP08
 
 - EP08《为什么要跑？》：**FINAL / LOCKED；STEP0–17 CLOSED**。
 - Showrunner FINAL：主创已明确确认。
@@ -60,9 +64,9 @@ EP09 的桥本第一志愿北海道大学、第二志愿东京都立大学；人
 
 三月毕业前返校不再表述为普通上学日。3月2日预行为1月30日后下一次全年级集合，3月3日正式典礼及前后工作作息已确认；不把全体未集合写成每一对朋友都未见面。EP12时长仍待确认；EP11—12已按典礼日中午分界。
 
-## 当前正式开发｜EP11《毕业》｜2026-10-01
+## EP11 开发历史｜2026-10-01
 
-主创于2026-09-30明确完成对齐并指定进入EP11 STEP0，于2026-10-01要求收口。当前进度见本页后文「当前：EP11」；权威：[本集任务定义](../episodes/ep11/episode-brief.md)。
+主创于2026-09-30明确完成对齐并指定进入EP11 STEP0，于2026-10-01要求收口。最终状态见页首；权威：[本集任务定义](../episodes/ep11/episode-brief.md)。
 
 - 一句话：每天都能见到的人，开始需要约才能见到了。
 - 一月中下旬至3月3日典礼日中午，约50分钟。主创于2026-10-01确认3月2日予行、3月3日正式典礼（2026年参照，周一／周二；故事绝对年份未定）。共同日常结束，各自生活加速，带着彼此未在场的新经历重新聚齐；上午重在庆祝。下午班会、私人相处与离校留给EP12。
@@ -177,7 +181,7 @@ S11保留2月14日下午白石收起备考资料、桥本祝贺后继续解题�
 
 ## 接下来
 
-**当前：EP11《毕业》STEP16 FINAL / LOCKED。** 主创已明确确认定稿；[定稿索引](../episodes/ep11/FINAL.md)、[正文](../episodes/ep11/screenplay.md)与[逐场锁定记录](../episodes/ep11/scene-locks.md)为现行入口。STEP17 尚未启动；EP12 未正式开发。下方为原阶段记录。
+**历史节点：EP11《毕业》STEP16 FINAL / LOCKED。** 主创已明确确认定稿；[定稿索引](../episodes/ep11/FINAL.md)、[正文](../episodes/ep11/screenplay.md)与[逐场锁定记录](../episodes/ep11/scene-locks.md)为现行入口。STEP17 已收口；EP12 未正式开发。下方为原阶段记录。
 
 **EP11 定稿后的编剧室留档（非 STEP17）：** [给主创的信](assistant-letters/2026-12-01-d-ep11.md)与[编剧室采访](creative-interviews/ep11-final-interview.md)为非 canon 创作记录。另依主创授权，补入[共同制作室的试笔纸盘](../world/music-and-art-annex-lock.md)；不改既有剧本，不指定后续集使用。
 
@@ -199,7 +203,7 @@ S11保留2月14日下午白石收起备考资料、桥本祝贺后继续解题�
 
 聊天中误写的3月2日3-C教室试稿未获主创确认，不纳入本次成果，不产生剪发、借书等新事实，不作为STEP2通过的依据；当前STEP2进展仅以已保存的行为跑测文件为准。
 
-远端发布按STEP0及后续日期、学生会制度确认提交的Git历史核验；当前工作状态以本节与EP11任务定义为准，前任EP08的POST-FINAL记录继续保留。
+远端发布按STEP0及后续日期、学生会制度确认提交的Git历史核验；当前工作状态以页首及 EP11 FINAL 索引为准，前任EP08的POST-FINAL记录继续保留。
 
 初衷与对齐记录：
 - [相泽栞初衷](research/2026-09-16-aizawa-shiori-room-opening-intention.md)

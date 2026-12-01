@@ -54,6 +54,10 @@ EP09 S07正片已写明：她看过影像文化、语言、视觉传播的课程
 
 本轮不确定乃校典礼日期、EP11—12分集边界或EP12时长；不改EP01—EP09定稿，不把二月录取提前回写到十一月。
 
+## EP11 FINAL｜正片所见
+
+[S10、S12–S13、S17a](../../episodes/ep11/screenplay.md)：2 月 12 日只同意松村告诉真夏，勿外传；19 日五人小聚时亲口向高山确认自己报了文学部。21 日查到录取后先告家里，再与真夏互报、私告南，之后发 3-D 班群。3 月 2 日向桥本说手续已经办好；不补写实际办理日。
+
 ## 现实资料与使用边界
 
 - [立教文芸・思想专修介绍](https://www.rikkyo.ac.jp/undergraduate/arts/department_06.html)及[文学部专修介绍](https://arts.rikkyo.ac.jp/undergraduate/comparative/index.html)：报考单位、文学与思想交叉、视觉媒体与文学比较、研讨及毕业成果形式；不预设角色师从某位教员。

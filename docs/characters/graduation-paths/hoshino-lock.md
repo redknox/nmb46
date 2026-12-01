@@ -47,6 +47,10 @@
 
 本轮不确定乃校典礼日期、EP11—12分集边界或EP12时长，不改EP01—EP09定稿，不把二月录取提前回写为十一月事实。
 
+## EP11 FINAL｜正片所见
+
+[S08、S13、S21](../../episodes/ep11/screenplay.md)：2 月 6 日先私下告诉飞鸟考上圣心，通话后才发 3-D 班群；21 日飞鸟查榜后向她私下报喜。3 月 3 日近午，南拉椅到飞鸟桌边，两人落座但尚未开饭。
+
 ## 现实资料与使用边界
 
 - [圣心女子大学基础课程](https://www.u-sacred-heart.ac.jp/academics/faculty/basic-course/)与[学部介绍](https://www.u-sacred-heart.ac.jp/academics/faculty/)：一年级基础课程及二年级学科分流。
