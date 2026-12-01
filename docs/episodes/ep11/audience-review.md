@@ -1,6 +1,6 @@
 # EP11《毕业》｜STEP11 观众视角审查
 
-> 状态：**STEP11 / PASS / CLOSED。主创确认收口；复核无 A 类 RED。未进入STEP12。**
+> 状态：**STEP11 / PASS / CLOSED。主创确认收口；复核无 A 类 RED。本报告记录 STEP11 基线。**
 >
 > 检查对象：[正文](screenplay.md)，基线 `ab69b6a`，23场。按[观众视角审查](../../writing/audience-perspective-review.md)只认得到画面、声音、对白和已播事实；不以人物卡、分场说明或后续集数填补。正文未改。
 

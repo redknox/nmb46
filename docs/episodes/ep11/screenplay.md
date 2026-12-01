@@ -1,6 +1,6 @@
 # EP11《毕业》｜剧本正文
 
-> 状态：**STEP12 COMPLETE｜23/23 已锁，非 FINAL。** [逐场锁定记录](scene-locks.md)已齐；STEP10 连续性、STEP11 观众视角均已通过。下一步是 STEP13 整集节奏／重复审查，尚未启动。以[Treatment](treatment.md)为执行依据；对白先按自然日语起稿，再以自然中文呈现。
+> 状态：**STEP16 FINAL READY｜23/23 场已锁，待主创确认 FINAL。** [逐场锁定记录](scene-locks.md)与[最终通读记录](final-read.md)均已收口。对白先按自然日语起稿，再以自然中文呈现。
 
 ## S01｜内景·3-C 教室·中午
 

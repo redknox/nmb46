@@ -1,6 +1,6 @@
 # EP11《毕业》｜STEP13 整集节奏／重复审查
 
-> **STEP13 PASS / CLOSED｜主创确认收口。** 基线为 [STEP12 锁定正文](https://github.com/redknox/nmb46/blob/33f941f317dc02212e568dd1f1d2963418cdf7dc/docs/episodes/ep11/screenplay.md)，S01–S21（含 S15a、S17a）共 23 场，按顺序连读。未改正文，未进入 STEP14，也不作 FINAL。
+> **STEP13 PASS / CLOSED｜主创确认收口。** 基线为 [STEP12 锁定正文](https://github.com/redknox/nmb46/blob/33f941f317dc02212e568dd1f1d2963418cdf7dc/docs/episodes/ep11/screenplay.md)，S01–S21（含 S15a、S17a）共 23 场，按顺序连读。本轮未改正文。
 
 ## 整集判断
 

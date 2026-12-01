@@ -1,6 +1,6 @@
 # EP11《毕业》｜STEP10 完整连续性审查
 
-> 状态：**STEP10 / PASS / CLOSED**。本轮检查客观时间、空间、知情、道具与因果；不评价主题、情绪或观众读法。正文仍是工作稿，非STEP12逐场锁定。
+> 状态：**STEP10 / PASS / CLOSED**。本轮检查客观时间、空间、知情、道具与因果；不评价主题、情绪或观众读法。审读时的正文为 STEP9 基线；当前正片状态见[剧本正文](screenplay.md)。
 >
 > 审读基线：`ee45a6d`（主创确认的STEP9收口稿，已纳入STEP8重跑后的校订），[正文](screenplay.md)共23场；核对[Treatment](treatment.md)、[现实审查](reality-review.md)、[一月校历](../../world/high3-january-calendar.md)、[后半季日历](../../structure/ep08-ep12-calendar-lock.md)、[分班](../../world/high3-home-rooms.md)、[HR座位](../../world/high3-home-room-seating-lock.md)与[进路锁](../../characters/graduation-paths-lock.md)。本轮不改正文内容。
 

@@ -1,6 +1,6 @@
 # EP11《毕业》｜STEP14 表演／镜头／空间／声音审查
 
-> **STEP14 PASS / CLOSED｜主创确认收口。** 对照 [23 场锁定正文](https://github.com/redknox/nmb46/blob/665d242164ef3126a2be8f1d71d6bf54127f83db/docs/episodes/ep11/screenplay.md)、[逐场锁定记录](scene-locks.md)及[整集节奏审查](rhythm-review.md)。未改正文，未启动 STEP15，不作 FINAL。以下为纸面拍摄核对；未勘景、走台或试音。
+> **STEP14 PASS / CLOSED｜主创确认收口。** 对照 [23 场锁定正文](https://github.com/redknox/nmb46/blob/665d242164ef3126a2be8f1d71d6bf54127f83db/docs/episodes/ep11/screenplay.md)、[逐场锁定记录](scene-locks.md)及[整集节奏审查](rhythm-review.md)。本轮未改正文。以下为纸面拍摄核对；未勘景、走台或试音。
 
 ## 结论
 
