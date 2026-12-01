@@ -2,9 +2,13 @@
 
 > 状态：**OPERATIONAL / NON-CANON**。这是恢复点，权威仍以 README、episode 稳定文件、Canon 与 Git 为准。
 
-## 当前状态｜EP11《毕业》
+## 当前状态｜EP10《旧礼堂》
 
-**FINAL / LOCKED；STEP0–17 CLOSED。** [定稿索引](../episodes/ep11/FINAL.md) · [正片](../episodes/ep11/screenplay.md) · [传播与审计](../episodes/ep11/canon-propagation.md)。EP10、EP12 均未正式开发，下一正式开发对象待主创指定。以下早期开发记录为历史，以本段及 FINAL 索引为准。
+**DEVELOPMENT / STEP0 IN PROGRESS。** 主创已确认 Room Opening 对齐并指定 EP10；本任编剧为藤原千秋（藤原 千秋 / ふじわら ちあき）。[本集任务定义草稿](../episodes/ep10/episode-brief.md) 已记录共识及经主创同意吸纳的候选素材：合唱部高三引退会兼旧礼堂告别演出、Fukase 地下音乐室告别／迁出。候选场景、演出条件、完整人物受力尚未锁；Gate 0 未通过，STEP1 未开始；既有 canon 未改。EP12 尚未正式开发。
+
+## 此前正式收口｜EP11《毕业》
+
+**FINAL / LOCKED；STEP0–17 CLOSED。** [定稿索引](../episodes/ep11/FINAL.md) · [正片](../episodes/ep11/screenplay.md) · [传播与审计](../episodes/ep11/canon-propagation.md)。以下早期开发记录为历史，以当前状态及 FINAL 索引为准。
 
 ## 此前正式收口｜EP08
 
