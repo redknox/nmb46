@@ -1,6 +1,6 @@
 # EP10《旧礼堂》｜STEP5 分场连续结构
 
-> **DRAFT / STEP6 REVIEW**。主创确认 Gate 4 PASS / CLOSED（2026-12-01）。大型因果结构依[Beat Sheet](beat-sheet.md)冻结；逐场共同创作，当前工作序号及时间估算可调整，具体对白和镜头未最终锁定。
+> **DRAFT / STEP5–6 PASS / CLOSED**。主创确认 Gate 4 PASS / CLOSED（2026-12-01）。大型因果结构依[Beat Sheet](beat-sheet.md)冻结；逐场共同创作，当前工作序号及时间估算可调整，具体对白和镜头未最终锁定。
 
 [任务定义](episode-brief.md) · [现实审查](reality-review.md) · [人物跑测](behavior-run.md) · [旧礼堂空间锁](../../world/old-auditorium-space-lock.md)
 
@@ -271,4 +271,9 @@ GREEN为结构／行为方向成立；YELLOW为实施或信息承载条件，不
 
 ### 5. 编剧审查结论
 
-结构层未见需重开STEP3–5的RED；上述S19信息承载为明确需落实事项。建议保留现有连续结构，下一步主创审议STEP6结果及S19补丁、生驹身份；专业研究为具体Treatment前置，按相关场景先查再写。**Gate 6 REVIEW / OPEN**，不代主创宣布PASS/CLOSED，不擅自进入STEP7。
+结构层未见需重开STEP3–5的RED；上述S19信息承载为明确需落实事项。建议保留现有连续结构，下一步主创审议STEP6结果及S19补丁、生驹身份；专业研究为具体Treatment前置，按相关场景先查再写。**Gate 6 REVIEW / OPEN**（本次审查时状态，最终收口见下）。
+
+
+## Gate 6收口｜2026-12-02
+
+主创明确确认通过STEP6并进入下一步。**Gate 6 PASS / CLOSED；STEP7 IN PROGRESS。** 既有风险与执行前置条件保留，S19信息缺口在Treatment落实，不视作已拍摄或已核验。当前执行权威：[Treatment](treatment.md)。
