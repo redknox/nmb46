@@ -4,7 +4,7 @@
 
 ## 当前状态｜EP10《旧礼堂》
 
-**DEVELOPMENT / STEP1 IN PROGRESS。** 主创已确认 Room Opening 对齐并指定 EP10；本任编剧为藤原千秋（藤原 千秋 / ふじわら ちあき）。2026-12-01 主创明确确认 Gate 0 CLOSED，[本集任务定义](../episodes/ep10/episode-brief.md) LOCKED；1M / 1S / 7L / 8R，樱井唯一M。合唱部引退暨旧礼堂内部告别音乐会、Fukase 地下音乐室告别／迁出为已吸纳素材，具体场景仍未锁。[STEP1 现实审查](../episodes/ep10/reality-review.md) REVIEW，工作模型与安全条件待确认；Gate 1 尚未通过。项目级 canon 未改，EP12 未正式开发。
+**DEVELOPMENT / STEP2 IN PROGRESS。** 主创已指定 EP10；本任编剧藤原千秋。STEP0–1 CLOSED：[任务定义](../episodes/ep10/episode-brief.md) LOCKED；[现实审查](../episodes/ep10/reality-review.md) PASS。1M / 1S / 7L / 8R，樱井唯一 M。演劇部已按主创授权补入世界设定；其他本集工程、演出与行为细节尚未传播为项目级 canon。[人物跑测](../episodes/ep10/behavior-run.md) DRAFT，首轮樱井与真夏，Gate 2 未通过。具体工程工期窗口须在STEP3前确认；告别演出以获准安全使用为前提。EP12 未正式开发。
 
 ## 此前正式收口｜EP11《毕业》
 
