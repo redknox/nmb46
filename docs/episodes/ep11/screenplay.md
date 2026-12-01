@@ -1,6 +1,6 @@
 # EP11《毕业》｜剧本正文
 
-> 状态：**DRAFT / STEP9 COMPLETE**。S01–21（含S15a、S17a）为主创确认的工作文本，非STEP12逐场锁定。[STEP10 连续性审查](continuity-review.md)已通过，下一入口STEP11。以[Treatment](treatment.md)为执行依据；对白先按自然日语起稿，再以自然中文呈现。
+> 状态：**STEP12 COMPLETE｜23/23 已锁，非 FINAL。** [逐场锁定记录](scene-locks.md)已齐；STEP10 连续性、STEP11 观众视角均已通过。下一步是 STEP13 整集节奏／重复审查，尚未启动。以[Treatment](treatment.md)为执行依据；对白先按自然日语起稿，再以自然中文呈现。
 
 ## S01｜内景·3-C 教室·中午
 
