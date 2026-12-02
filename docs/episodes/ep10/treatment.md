@@ -1,6 +1,6 @@
 # EP10《旧礼堂》｜STEP7 Treatment
 
-> **REVIEW / STEP7 COMPLETE；STEP8 REVIEW / OPEN**。主创于2026-12-02明确通过Gate6；STEP0–6 CLOSED。依据[Scene List及压力测试](scene-list.md)、[Beat Sheet](beat-sheet.md)逐场落实可拍行动，不等于逐场LOCK。专业行为先研究，不以戏剧效果替代安全／合规判断。
+> **PASS / CLOSED；STEP7–8 CLOSED**。主创于2026-12-02明确通过Gate6；STEP0–6 CLOSED。依据[Scene List及压力测试](scene-list.md)、[Beat Sheet](beat-sheet.md)逐场落实可拍行动，不等于逐场LOCK。专业行为先研究，不以戏剧效果替代安全／合规判断。
 
 ## 执行约束
 
@@ -346,3 +346,9 @@ S13执行部提交议案，議長召集評議員会；S16十二代表、会长�
 ### 7. Gate8建议
 
 结构及人物功能稳定，未发现要求退回STEP3—5的RED。重要修补提案：旧厅专业声学基准在拆除前经许可完成并在S18一句交代；采用相对日程与时长预算；S20总人数、换场和伴奏在实际制作验证。6/15亿仍为剧中概算，法定安全及演出版权未经专业审批，不能视为已验证。真实来源只认本次实际检索列明的网页；此前未经查验的其他引用不作为证据。此前虚称已检索的事实不得用本轮查询倒填；本次能证明的仅上述内容。**Gate8 REVIEW / OPEN，待主创审议，不提前进入STEP9、不开screenplay.md。**
+
+## Gate8收口｜2026-12-02
+
+主创明确确认STEP8通过。采纳约50:40工作估时、三周相对工作链、旧厅专业声学基准测量在受控许可窗口完成并于S18简短确认、S20换场60秒及两曲完整。S19反馈声学专项经费与Fukase参考资料，预留45秒；S20暂估8:15。专业及制作条件继续保留，非现实安全认证或工程预算核定。Gate8 **PASS / CLOSED**；STEP9 IN PROGRESS，S01 screenplay候选待主创审议后写入唯一正文；未提前锁场。
+
+来源追踪：本次真实网页检索确认文科省出入口／坡道设计说明（https://www.mext.go.jp/a_menu/shisetu/seibi/detail_00006.html）、林野厅木曾五木（https://www.rinya.maff.go.jp/chubu/kiso/morigatari/kisogoboku.html）、清水建设歌舞伎座舞台檜材使用案例（https://www.shimz.co.jp/mokkou/topics/detail/index.html?id=74）。仅作S01现实参照；其他专业来源按实际工具记录逐项核验，历史审查的“已检索”标签不单独作为证据。
