@@ -215,7 +215,7 @@ S01—S20及S09a、S12a共22个工作场次已获主创Treatment方向确认。S
 - 2026-12-02待复核的参考链接（此前标记为实际检索不准确，不能视为已完成核验）：[ゆず官方发行资料](https://webhook.yuzu-official.com/contents/discography/613d81f6-1b42-4c9a-9eb5-6be5971a7501)确认歌曲及2002年发行；[Yamaha ぷりんと楽譜](https://www.print-gakufu.com/score/detail/74525/)列初至中级吉他和弦谱；[U-FRET初学者版](https://www.ufret.jp/song.php?data=58805)及[视频版](https://www.ufret.jp/song.php?data=108888)确认存在简化和弦伴奏，但仍有F等对初学者有一定难度的和弦；[J-Total Music原调和弦谱](https://music.j-total.net/data/037yu/002_yuzu/011.html)显示原调C及若干转位和弦；[RAG初学者曲目介绍](https://www.ragnet.co.jp/no-capo-guitar-play-songs?disp=more)提示原曲跳动节奏亦需练习。上述支持简单吉他编配可行，不保证零基础数日掌握原版。Fukase可以为特定演唱音域改调、选择易按和弦及简化节奏；生田已有专业音乐训练有助于节奏、和声理解，不等于有吉他手部技能。须留实际练习窗口，最终编配和演唱调性待S20专业核查；不复刻整首谱或歌词。
 - 约25秒工作估算，具体手机对白、视频长度和现场演奏条件留后续打磨。修订候选待主创审议。
 
-- 主创确认S15修订Treatment方向：礼貌请教编曲、视频可听几个不成曲的独立和弦，随即切出。具体音乐技术仍待核验。
+- STEP9 主创通过[S15 正文](screenplay.md)。生田试过钢琴伴奏后通过 LINE 请教 Fukase。稍后她在书桌前做题时收到木吉他示范视频，第三个和弦响起即切。具体音乐技术仍待核验。
 
 ## S16｜学生会評議員会（主创确认Treatment方向）
 
