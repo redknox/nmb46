@@ -1,6 +1,6 @@
 # EP10《旧礼堂》｜剧本正文
 
-> 状态：STEP9 CLOSED，22场均经主创逐场通过。[STEP10 完整连续性审查](continuity-review.md) PASS / CLOSED。[STEP12 逐场锁定](scene-locks.md)进行中，S01—S06 已锁，尚未定稿。编剧：藤原千秋。
+> 状态：STEP9 CLOSED，22场均经主创逐场通过。[STEP10 完整连续性审查](continuity-review.md) PASS / CLOSED。[STEP12 逐场锁定](scene-locks.md)进行中，S01—S07 已锁，尚未定稿。编剧：藤原千秋。
 
 ## S01｜外景、内景·旧礼堂·上午
 
@@ -1061,7 +1061,7 @@
 他用铅笔指了指图纸。
 
 **研究人员**  
-不过，两侧的舞台能扩出去的空间就很有限了。
+不过，舞台两侧能增加的空间就很有限了。
 
 教授俯下身，看了看图纸。
 
