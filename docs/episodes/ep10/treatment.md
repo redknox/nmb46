@@ -349,6 +349,6 @@ S13执行部提交议案，議長召集評議員会；S16十二代表、会长�
 
 ## Gate8收口｜2026-12-02
 
-主创明确确认STEP8通过。采纳约50:40工作估时、三周相对工作链、旧厅专业声学基准测量在受控许可窗口完成并于S18简短确认、S20换场60秒及两曲完整。S19反馈声学专项经费与Fukase参考资料，预留45秒；S20暂估8:15。专业及制作条件继续保留，非现实安全认证或工程预算核定。Gate8 **PASS / CLOSED**；STEP9 IN PROGRESS，S01 screenplay候选待主创审议后写入唯一正文；未提前锁场。
+主创明确确认STEP8通过。采纳约50:40工作估时、三周相对工作链、旧厅专业声学基准测量在受控许可窗口完成并于S18简短确认、S20换场60秒及两曲完整。S19反馈声学专项经费与Fukase参考资料，预留45秒；S20暂估8:15。专业及制作条件继续保留，非现实安全认证或工程预算核定。Gate8 **PASS / CLOSED**；STEP9 IN PROGRESS，获主创确认的场次依次写入[剧本正文](screenplay.md)，逐场锁定留至STEP12。
 
 来源追踪：本次真实网页检索确认文科省出入口／坡道设计说明（https://www.mext.go.jp/a_menu/shisetu/seibi/detail_00006.html）、林野厅木曾五木（https://www.rinya.maff.go.jp/chubu/kiso/morigatari/kisogoboku.html）、清水建设歌舞伎座舞台檜材使用案例（https://www.shimz.co.jp/mokkou/topics/detail/index.html?id=74）。仅作S01现实参照；其他专业来源按实际工具记录逐项核验，历史审查的“已检索”标签不单独作为证据。
