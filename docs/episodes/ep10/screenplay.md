@@ -1,6 +1,6 @@
 # EP10《旧礼堂》｜剧本正文
 
-> 状态：STEP9 CLOSED，22场均经主创逐场通过。[STEP10 完整连续性审查](continuity-review.md) PASS / CLOSED。[STEP12 逐场锁定](scene-locks.md)进行中，S01—S05 已锁，尚未定稿。编剧：藤原千秋。
+> 状态：STEP9 CLOSED，22场均经主创逐场通过。[STEP10 完整连续性审查](continuity-review.md) PASS / CLOSED。[STEP12 逐场锁定](scene-locks.md)进行中，S01—S06 已锁，尚未定稿。编剧：藤原千秋。
 
 ## S01｜外景、内景·旧礼堂·上午
 
@@ -904,6 +904,8 @@
 嗯。还有搬布景的时候。
 
 万理华拿起桌上的一把长尺，又把笔袋往前推了推。
+
+万理华用手指点了点笔袋。
 
 **万理华**  
 比如说，这个是合唱台。
