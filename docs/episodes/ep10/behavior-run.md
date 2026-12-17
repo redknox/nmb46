@@ -2,6 +2,8 @@
 
 > **PASS / STEP2 CLOSED**。2026-12-01 主创确认 Gate 2 PASS，进入 STEP3。下列各轮为历史跑测记录，后轮确认覆盖前轮候选；不锁尚未确认的场次、台词或完整故事骨架。
 
+> **定稿对照**　以下跑测曾按赞成与反对简记。以 [S16 定稿](screenplay.md)按方案表决为准，重建八票、改修三票、弃权一票。卡琳在改修一轮举手，其余个人票向未指定。
+
 ## 输入
 [任务定义](episode-brief.md)、[现实审查](reality-review.md)、[行为引擎](../../series-bible/behavior-engine-v0.1.md)、[关系网](../../series-bible/relationship-network-v0.2.md)。学校已完成阶段性专业评估，需要学生会提出学生侧立场及过渡需求；保留改修与重建皆有理由，均须安全合规，工期比较尚待确定。1M/1S/7L/8R不变。
 
