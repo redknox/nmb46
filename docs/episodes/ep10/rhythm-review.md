@@ -1,7 +1,7 @@
 # EP10《旧礼堂》｜STEP13 整集节奏与重复审查
 
-> **REVIEW / OPEN**　2026-12-17　藤原千秋  
-> 已按放映顺序通读[逐场锁定版正文](https://github.com/redknox/nmb46/blob/d3bc165291181921377866cca943567f63f91070/docs/episodes/ep10/screenplay.md)，含 S09a、S12a，共 22 场。参照[逐场锁定记录](scene-locks.md)与[Treatment 末尾的 STEP8 估时](treatment.md)。本轮建议通过，待主创确认。正文未改。
+> **STEP13 PASS / CLOSED**　2026-12-17　藤原千秋  
+> 已按放映顺序通读[逐场锁定版正文](https://github.com/redknox/nmb46/blob/d3bc165291181921377866cca943567f63f91070/docs/episodes/ep10/screenplay.md)，含 S09a、S12a，共 22 场。参照[逐场锁定记录](scene-locks.md)与[Treatment 末尾的 STEP8 估时](treatment.md)。主创已确认收口。正文未改。
 
 ## 最容易走神的地方
 
@@ -64,4 +64,4 @@ STEP8 的 **50:40** 是正文完成前的工作预算。锁定稿里最长的一
 
 **S20 单列 8:15。** 开场 0:30、《おんがく》3:00、换场 1:00、《またあえる日まで》3:20、掌声至切黑 0:25。第一段副歌学妹跟唱，第二段副歌台上台下接句，尾段大家同时唱。唱和在原有乐句内完成，按此安排不另加一轮副歌。两曲实际长度和换场仍待实排。前面的会如果超时，先回到会上找重复。
 
-本轮未见需要重开锁定场次的结构问题。建议保留 22 场正文，将 S10、S18 的时间压力带入后续复核。**STEP13 待主创确认收口。**
+本轮未见需要重开锁定场次的结构问题。主创确认保留 22 场正文，S10、S18 的时间压力带入[STEP14 审查](performance-review.md)。**STEP13 PASS / CLOSED。**
