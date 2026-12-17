@@ -1,7 +1,7 @@
 # EP10《旧礼堂》｜STEP14 表演、镜头、空间与声音审查
 
-> **STEP14 REVIEW / OPEN**　2026-12-17　藤原千秋  
-> 主创已确认 [STEP13 收口](rhythm-review.md)。本轮依[锁定正文](https://github.com/redknox/nmb46/blob/d0cb58e6db82eac59b7d0b20865b72265b89c8b3/docs/episodes/ep10/screenplay.md)、[逐场记录](scene-locks.md)及[视觉注意力与镜头节奏原则](../../series-bible/visual-attention-and-shot-rhythm-v0.1.md)核对全部 22 场。纸面审查建议通过，待主创确认。正文未改。
+> **STEP14 PASS / CLOSED**　2026-12-17　藤原千秋  
+> 主创已确认 [STEP13 收口](rhythm-review.md)。本轮依[锁定正文](https://github.com/redknox/nmb46/blob/d0cb58e6db82eac59b7d0b20865b72265b89c8b3/docs/episodes/ep10/screenplay.md)、[逐场记录](scene-locks.md)及[视觉注意力与镜头节奏原则](../../series-bible/visual-attention-and-shot-rhythm-v0.1.md)核对全部 22 场。主创确认纸面审查通过。正文未改。
 
 ## 先看两次低头
 
@@ -65,4 +65,4 @@
 - [STEP13](rhythm-review.md)提醒的 S10 汇报和 S18 费用讨论，先按上述动作连读计时。保留两次真正的等待，樱井理完纸等唐泽开口，唐泽看完平面图再问木材。
 - 按[3-C 座位](../../world/high3-home-room-seating-lock.md)复排暖宝宝。实地走两队换场，检查琴、指挥与前排视线。以现场编配试听无伴奏尾音、吉他与齐唱的平衡、台下第一声回应和后方老师加入的可辨度。
 
-**纸面结论**　没有需要改对白、补场或重开锁定正文的问题。上述机位与走位为可选执行方案。尚未勘景、计时试读、试唱、试映或核验音乐授权。STEP14 待主创确认收口。
+**纸面结论**　没有需要改对白、补场或重开锁定正文的问题。上述机位与走位为可选执行方案。尚未勘景、计时试读、试唱、试映或核验音乐授权。主创已确认 STEP14 收口，进入[最终无工具通读](final-read.md)。
