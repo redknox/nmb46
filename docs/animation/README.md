@@ -30,6 +30,8 @@
 
 [第 01 项设定页](01-art-direction.md)记录已确认的画风与学生立绘参考。学生仪容沿用[学院生活规则](../world/student-uniform-and-rule-review-lock.md#学生仪容与化妆)。
 
+**第 02 项已确认的配色原则**　建筑与环境整体保持低饱和度。人物保留自然的肤色、发色与瞳色。三年级领巾采用第二版色板的 C 方案，基准色为深紫（sRGB `#5C3285`）。第 08 项另行确认学院标准色。
+
 - [x] **01** [整体画风](01-art-direction.md)｜人物与环境放在同一画面里时的观感、线条与手绘质感
 - [ ] **02** 基础色彩｜主色、辅助色、饱和度与明暗关系
 - [ ] **03** 人物绘制规范｜身体比例、五官、头发、皮肤与阴影
@@ -50,7 +52,7 @@
 
 ## 13—25　制服与服装
 
-参照[学院与年级领巾](../world/school.md)、[制服与生活规则](../world/student-uniform-and-rule-review-lock.md)、[教职员仪容](../series-bible/nogizaka-faculty-attire-lock.md)及 [EP07 海边合宿](../episodes/ep07/visual-direction.md)。三年级佩戴乃木坂紫，一、二年级色相仍待美术确认。
+参照[学院与年级领巾](../world/school.md)、[制服与生活规则](../world/student-uniform-and-rule-review-lock.md)、[教职员仪容](../series-bible/nogizaka-faculty-attire-lock.md)及 [EP07 海边合宿](../episodes/ep07/visual-direction.md)。三年级领巾用色见第 02 项，一、二年级色相仍待美术确认。
 
 - [ ] **13** 冬季制服
 - [ ] **14** 夏季制服
