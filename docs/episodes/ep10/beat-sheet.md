@@ -1,6 +1,6 @@
 # EP10《旧礼堂》｜STEP3 Beat Sheet
 
-> **STEP3–4 PASS / CLOSED**。2026-12-01 主创确认 Gate 3、Gate 4 收口，进入 STEP5。八段大型因果结构冻结；具体场次、对白、工程参数与成片时长仍未锁。
+> **STEP3–4 PASS / CLOSED**。2026-12-01 主创确认 Gate 3、Gate 4 收口，进入 STEP5。八段大型因果结构冻结。后续 22 场及对白见[逐场锁定](scene-locks.md)。工程参数与成片时长仍待制作核验。
 
 ## 输入与边界
 

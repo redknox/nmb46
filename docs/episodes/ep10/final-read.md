@@ -1,7 +1,7 @@
 # EP10《旧礼堂》｜STEP15 最终无工具通读
 
-> **STEP15 OPEN**　2026-12-17　藤原千秋  
-> [STEP14](performance-review.md) 已由主创确认收口。以下是我读完[全稿](screenplay.md)后的感受，留给主创一起讨论。
+> **STEP15 PASS / CLOSED**　2026-12-17　藤原千秋  
+> [STEP14](performance-review.md) 已由主创确认收口。以下保留读完[全稿](screenplay.md)后的感受。
 
 我这次最想讲的，居然是西野的椅子。
 
@@ -41,4 +41,4 @@
 
 ——藤原千秋
 
-本轮不提正文修改。STEP15 待主创确认，尚未定稿。
+2026-12-17，主创确认 STEP15 收口。正文未改。
