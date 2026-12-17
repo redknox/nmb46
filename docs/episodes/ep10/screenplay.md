@@ -1,6 +1,6 @@
 # EP10《旧礼堂》｜剧本正文
 
-> 状态：STEP9 CLOSED，22场均经主创逐场通过。[STEP10 完整连续性审查](continuity-review.md) PASS / CLOSED。[STEP12 逐场锁定](scene-locks.md)已完成，22/22 场已锁（含 S09a、S12a），尚未定稿。编剧：藤原千秋。
+> 状态：**FINAL / LOCKED。正片权威文本。** 2026-12-17 主创确认定稿。编剧：藤原千秋。全 22 场（含 S09a、S12a），见[逐场锁定记录](scene-locks.md)。
 
 ## S01｜外景、内景·旧礼堂·上午
 
