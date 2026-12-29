@@ -2,13 +2,19 @@
 
 > 状态：**OPERATIONAL / NON-CANON**。这是恢复点，权威仍以 README、episode 稳定文件、Canon 与 Git 为准。
 
-## 当前状态｜EP10《旧礼堂》
+## 当前状态｜EP12《放学后》
+
+2026-12-29　水野灯　DEVELOPMENT · [STEP 0 本集任务定义](../episodes/ep12/episode-brief.md) OPEN。主创已确认对齐，班会后各自自由行动。下一问题为受力与时长试算。先让她们决定怎样使用时间，允许有人高高兴兴地离开。
+
+非正典留档　[主创访谈](creative-interviews/2026-12-29-ep12-showrunner-interview.md) · [水野灯的创作初衷](research/2026-12-29-mizuno-akari-room-opening-intention.md)
+
+## 此前正式收口｜EP10《旧礼堂》
 
 **POST-FINAL · EP10 FINAL / LOCKED · STEP0–17 CLOSED**　2026-12-17 主创明确确认定稿。藤原千秋完成本集。分支 `main`，[正文定稿提交 4580d5c](https://github.com/redknox/nmb46/commit/4580d5ced69a52dc594d00c0e43948740f2ea9f7)。[定稿索引](../episodes/ep10/FINAL.md) · [正片](../episodes/ep10/screenplay.md) · [跨集事实](../structure/ep10-final-canon-lock.md) · [传播与审计](../episodes/ep10/canon-propagation.md)。
 
 玲香把八票支持的推荐与不同意见一起交给学校。理事会批准重建和声学专项经费。卡琳投改修票，仍想回来唱一次。旧礼堂小型演出收在生田拍琴、掌声和笑声里。新礼堂在本届毕业时尚未建成。实排、专业核验与授权留制作。
 
-EP01—EP11 已定稿。EP12 只保留既有分集接口，未进入正式开发。本任不接写下一集，下一项正式开发工作由主创指定。
+EP01—EP11 已定稿。以下均为此前各集历史记录。
 
 ## 此前正式收口｜EP11《毕业》
 
