@@ -4,7 +4,7 @@
 
 ## 当前状态｜EP12《放学后》
 
-2026-12-29　水野灯　DEVELOPMENT · [STEP 0 本集任务定义](../episodes/ep12/episode-brief.md) OPEN。主创已确认对齐，班会后各自自由行动。下一问题为受力与时长试算。先让她们决定怎样使用时间，允许有人高高兴兴地离开。
+2026-12-29　水野灯　DEVELOPMENT · [STEP 0 本集任务定义](../episodes/ep12/episode-brief.md) LOCKED / CLOSED，[STEP 1 现实审查](../episodes/ep12/reality-review.md)进行中。超长特别篇，素材优先。班会后各自自由行动。先让她们决定怎样使用时间，允许有人高高兴兴地离开。
 
 非正典留档　[主创访谈](creative-interviews/2026-12-29-ep12-showrunner-interview.md) · [水野灯的创作初衷](research/2026-12-29-mizuno-akari-room-opening-intention.md)
 

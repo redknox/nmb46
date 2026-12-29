@@ -24,7 +24,7 @@
 
 - 单季 12 集
 - 常规集约 50 分钟
-- EP11、EP12 共同承担毕业收束，以典礼日中午为界；EP11 约50分钟，EP12 最终时长待确认，原90分钟特别篇不再作为默认硬约束
+- EP11、EP12 共同承担毕业收束，以典礼日中午为界；EP11 约50分钟，EP12 按超长特别篇开发，素材优先，最终时长由剪辑决定
 - EP01《入学》：**FINAL / LOCKED**
 - EP02《裙摆》：**FINAL / LOCKED**
 - EP03《午休》：**FINAL / LOCKED**
@@ -38,7 +38,7 @@
 - EP08 Canon Propagation 与 Link / Status Audit：**PASS / CLOSED**
 - EP10《旧礼堂》 **FINAL / LOCKED · STEP0–17 CLOSED**　编剧藤原千秋。[定稿索引](docs/episodes/ep10/FINAL.md) · [剧本正文](docs/episodes/ep10/screenplay.md) · [传播与审计](docs/episodes/ep10/canon-propagation.md) · [跨集事实](docs/structure/ep10-final-canon-lock.md)
 - EP11《毕业》 **FINAL / LOCKED · STEP0–17 CLOSED**　[定稿索引](docs/episodes/ep11/FINAL.md) · [剧本正文](docs/episodes/ep11/screenplay.md) · [传播与审计](docs/episodes/ep11/canon-propagation.md) · [跨集事实](docs/structure/ep11-final-canon-lock.md)
-- 当前状态为 **EP01—EP11 已定稿**。EP12《放学后》由水野灯担任编剧，已进入 [STEP 0 本集任务定义](docs/episodes/ep12/episode-brief.md)（OPEN）。
+- 当前状态为 **EP01—EP11 已定稿**。EP12《放学后》由水野灯担任编剧，[STEP 0 本集任务定义](docs/episodes/ep12/episode-brief.md) 已确认，STEP 1 现实审查进行中。
 - EP11 权威任务定义：[episode-brief.md](docs/episodes/ep11/episode-brief.md)；现实审查与已确认典礼流程：[reality-review.md](docs/episodes/ep11/reality-review.md)；人物跑测与SNS信息流参考：[behavior-run.md](docs/episodes/ep11/behavior-run.md)（PASS / CLOSED）；[故事骨架与结构压力测试](docs/episodes/ep11/beat-sheet.md)（STEP4 PASS / CLOSED；约50分钟为成片试算）。EP10 权威开发文件：[任务定义](docs/episodes/ep10/episode-brief.md)（LOCKED）、[现实审查](docs/episodes/ep10/reality-review.md)（PASS / CLOSED）、[人物跑测](docs/episodes/ep10/behavior-run.md)（PASS / CLOSED）；[故事骨架及结构压力测试](docs/episodes/ep10/beat-sheet.md)（STEP3–4 PASS / CLOSED；约50分钟试算，大型因果结构冻结）；[分场及压力测试](docs/episodes/ep10/scene-list.md)（STEP5–6 PASS / CLOSED）；[Treatment](docs/episodes/ep10/treatment.md)（STEP7–8 PASS / CLOSED）；[剧本正文](docs/episodes/ep10/screenplay.md)（STEP16 FINAL / LOCKED，22 场）；[完整连续性审查](docs/episodes/ep10/continuity-review.md)（STEP10 PASS / CLOSED）；[观众视角审查](docs/episodes/ep10/audience-review.md)（STEP11 PASS / CLOSED）；[逐场锁定](docs/episodes/ep10/scene-locks.md)（STEP12 CLOSED，22/22）、[整集节奏与重复审查](docs/episodes/ep10/rhythm-review.md)（STEP13 PASS / CLOSED）、[表演、镜头、空间与声音审查](docs/episodes/ep10/performance-review.md)（STEP14 PASS / CLOSED）及[最终无工具通读](docs/episodes/ep10/final-read.md)（STEP15 PASS / CLOSED）。
 
 EP09 先于 EP08 完成属于有意的非线性开发顺序。EP08 现已完成 STEP0–17，Showrunner FINAL、Canon Propagation、Link / Status Audit 全部 CLOSED。正片唯一母稿为 `docs/episodes/ep08/screenplay.md`，状态索引见 `docs/episodes/ep08/FINAL.md`，长期事实见 `docs/structure/ep08-final-canon-lock.md`，体育祭运行规则见 `docs/world/sports-festival-lock.md`。
