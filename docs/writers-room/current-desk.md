@@ -4,7 +4,9 @@
 
 ## 当前状态｜EP12《放学后》
 
-2026-12-31　水野灯　DEVELOPMENT · [STEP 0 本集任务定义](../episodes/ep12/episode-brief.md) LOCKED / CLOSED，[STEP 1 现实审查](../episodes/ep12/reality-review.md) PASS / CLOSED，[STEP 2 人物跑测](../episodes/ep12/behavior-run.md)进行中，已确认四位担任午休戏、深川拍卫藤及[白石与桥本纪念册道具原文](../episodes/ep12/graduation-album-messages.md)。散班后保留西野为白石画布偶猫、飞鸟主动约南出去转转。正试跑飞鸟与南的行动，班会细节仍开放。超长特别篇，素材优先。班会后各自自由行动。先让她们决定怎样使用时间，允许有人高高兴兴地离开。
+主创确认[铃木保奈美任高三学年主任](../characters/adult-status.md)，保留午休为四位担任合影、主楼前与抱花的江口打趣两段戏。
+
+2027-01-01　水野灯　DEVELOPMENT · [STEP 0 本集任务定义](../episodes/ep12/episode-brief.md) LOCKED / CLOSED，[STEP 1 现实审查](../episodes/ep12/reality-review.md) PASS / CLOSED，[STEP 2 人物跑测](../episodes/ep12/behavior-run.md)进行中，已确认四位担任午休戏、深川拍卫藤及[白石与桥本纪念册道具原文](../episodes/ep12/graduation-album-messages.md)。散班后保留西野为白石画布偶猫、飞鸟主动约南出去转转。正试跑飞鸟与南的行动，班会细节仍开放。超长特别篇，素材优先。班会后各自自由行动。先让她们决定怎样使用时间，允许有人高高兴兴地离开。
 
 非正典留档　[主创访谈](creative-interviews/2026-12-29-ep12-showrunner-interview.md) · [水野灯的创作初衷](research/2026-12-29-mizuno-akari-room-opening-intention.md)
 
